@@ -1,0 +1,48 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API",
+  "elements": [
+    {
+      "type": "node",
+      "id": 1111111,
+      "lat": 43.6047,
+      "lon": 1.4442,
+      "tags": {
+        "amenity": "hairdresser",
+        "name": "Salon Coiffure Dupont",
+        "phone": "05 61 23 45 67",
+        "addr:housenumber": "15",
+        "addr:street": "Rue Saint-Rome",
+        "addr:postcode": "31000",
+        "addr:city": "Toulouse",
+        "opening_hours": "Mo-Sa 09:00-19:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2222222,
+      "lat": 43.6100,
+      "lon": 1.4350,
+      "tags": {
+        "amenity": "hairdresser",
+        "name": "Barber Shop Toulouse",
+        "contact:phone": "+33561987654",
+        "website": "https://barber-toulouse.fr",
+        "addr:postcode": "31000",
+        "addr:city": "Toulouse"
+      }
+    },
+    {
+      "type": "way",
+      "id": 3333333,
+      "center": {
+        "lat": 43.6150,
+        "lon": 1.4500
+      },
+      "tags": {
+        "amenity": "hairdresser",
+        "name": "Institut Beauté Marie"
+      }
+    }
+  ]
+}

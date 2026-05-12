@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+*.coverage
+
+# Environnement
+.env
+*.local
+
+# Playwright
+playwright-report/
+test-results/
+
+# Storage local (screenshots, HTML bruts)
+/tmp/agent-detection-storage/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker
+*.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
